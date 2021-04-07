@@ -3,3 +3,8 @@
 * [Little description of the clustering and how it all works](https://stackoverflow.com/questions/5050250/fast-way-of-getting-the-dominant-color-of-an-image)
 * [Color difference](https://en.wikipedia.org/wiki/Color_difference)
 * [Theory and Math 'bout DC](https://tberg.dk/post/determining-dominant-colors/)
+* [Python code DC](https://predictivehacks.com/get-the-dominant-colors-of-an-image-with-k-means/)
+* [Python code DC /2](https://www.dataquest.io/blog/tutorial-colors-image-clustering-python/)
+* [Python code DC /3](https://buzzrobot.com/dominant-colors-in-an-image-using-k-means-clustering-3c7af4622036)
+* [Description of an implementation and code](https://medium.com/swlh/extract-dominant-colors-from-an-existing-image-k-means-clustering-algorithm-e9acb36a9c45)
+* [Just 'bout colors](https://seaborn.pydata.org/tutorial/color_palettes.html#using-named-colors-from-the-xkcd-color-survey)
