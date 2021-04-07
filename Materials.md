@@ -1,3 +1,4 @@
+РЕШИТЬ ПРОБЛЕМУ В ФОРМАТАМИ!
 * [Theory of finding dominant colors](https://charlesleifer.com/blog/using-python-and-k-means-to-find-the-dominant-colors-in-images/)
 * [Mathematic of dominant colors](https://www.sciencedirect.com/science/article/pii/S2214914720304608)
 * [Little description of the clustering and how it all works](https://stackoverflow.com/questions/5050250/fast-way-of-getting-the-dominant-color-of-an-image)
