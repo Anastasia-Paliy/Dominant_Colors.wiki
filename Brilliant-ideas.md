@@ -1,1 +1,2 @@
-* !!!
+* [Idea for finding dominant colors and get a pallete which focuses on the frequency of colors](https://ailephant.com/dominant-colors-in-image-with-k-means/)
+* [The above idea, but more details](https://code.likeagirl.io/finding-dominant-colour-on-an-image-b4e075f98097)
