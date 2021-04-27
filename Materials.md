@@ -2,6 +2,7 @@
 * [Wiki page about k-means](https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4_k-%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D1%85)
 * [Wiki page about k-means++](https://ru.wikipedia.org/wiki/K-means%2B%2B)
 * [Kohonen neural network](https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D0%B5%D1%82%D1%8C_%D0%9A%D0%BE%D1%85%D0%BE%D0%BD%D0%B5%D0%BD%D0%B0)
+* [Color Thief](https://github.com/fengsp/color-thief-py)
 * [Theory of finding dominant colors](https://charlesleifer.com/blog/using-python-and-k-means-to-find-the-dominant-colors-in-images/)
 * [Mathematic of dominant colors](https://www.sciencedirect.com/science/article/pii/S2214914720304608)
 * [Little description of the clustering and how it all works](https://stackoverflow.com/questions/5050250/fast-way-of-getting-the-dominant-color-of-an-image)
