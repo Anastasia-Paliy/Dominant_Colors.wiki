@@ -13,6 +13,7 @@
 * [Python code DC /2](https://www.dataquest.io/blog/tutorial-colors-image-clustering-python/)
 * [Python code DC /3](https://buzzrobot.com/dominant-colors-in-an-image-using-k-means-clustering-3c7af4622036)
 * [Description of an implementation and code](https://medium.com/swlh/extract-dominant-colors-from-an-existing-image-k-means-clustering-algorithm-e9acb36a9c45)
+* 
 * [Idea for finding dominant colors and get a pallete which focuses on the frequency of colors](https://ailephant.com/dominant-colors-in-image-with-k-means/)
 * [The above idea, but more details](https://code.likeagirl.io/finding-dominant-colour-on-an-image-b4e075f98097)
 * [Just 'bout colors](https://seaborn.pydata.org/tutorial/color_palettes.html#using-named-colors-from-the-xkcd-color-survey)
